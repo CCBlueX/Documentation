@@ -18,11 +18,12 @@ If a session has expired or the login of an account is refused, the account turn
 
 ### Microsoft Login
 
-Use this if you bought Minecraft with a Microsoft account. There are three ways to sign in:
+Use this if you bought Minecraft with a Microsoft account. There are four ways to sign in:
 
 - **WebView** opens a browser window inside the game.
 - **Device Code** shows a link and a code. Open the link on any device and type in the code.
 - **Credentials** signs in with the email address and password of your Microsoft account.
+- **Cookie** signs in with a cookie file exported from your web browser. Drag a `.txt` or `.zip` file onto the box, or click the box to pick the file.
 
 <video controls src="/images/get-started/account-manager/login-with-microsoft.mp4" style="max-width: 100%; border-radius: 8px;"></video>
 
