@@ -120,6 +120,7 @@ class SystemBrowser(
 | `start()`                                       | Called on the render thread once `whenAvailable` was called.                                        |
 | `update()`                                      | Called every frame on the render thread while `isInitialized` is true.                              |
 | `stop()`                                        | Called when the game shuts down.                                                                    |
+| `release()`                                     | Called on the render thread when the client unloads while the game keeps running. Calls `stop()` unless overridden. Override it to keep a browser process running that cannot start twice in one game, then stop it fully in `stop()`. |
 | `createBrowser(url, position, settings, priority, incognito, inputAcceptor)` | Opens a page and returns its `Browser`.                            |
 | `isInitialized`                                 | Whether `start()` has finished.                                                                     |
 | `browsers`                                      | The open pages.                                                                                     |
@@ -146,4 +147,4 @@ The client does not pass input to pages. A backend whose pages take input listen
 
 ---
 
-*Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/integration/backend)*
+*Last updated: 2026-12-04, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/integration/backend)*
