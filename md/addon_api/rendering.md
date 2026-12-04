@@ -121,6 +121,7 @@ Draws a line between two points relative to the current origin, through blocks. 
 | `darker()`                               | Each channel at 70 %.                                                |
 | `interpolateTo(other, t)`                | Between this color (`t = 0f`) and `other` (`t = 1f`). `t` is a `Float`.  |
 | `Color4b.ofHSB(h, s, b)`                 | From hue, saturation and brightness.                                 |
+| `Color4b.ofKelvin(temperature)`          | From a light temperature in kelvin, e.g. `1900` for candle light. `temperature` is an `Int` above 0. |
 
 ### From Java
 

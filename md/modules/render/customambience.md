@@ -50,6 +50,11 @@ You can use it to clear fog, lock a time of day you like, or add floating partic
 | WorldParticles → [Simple] → Wander → Speed | Decimal | 1.0 | 0.1..5.0 | How fast particles float around. |
 | WorldParticles → [Simple] → Particle | Choice | Spark | Orbiz, Star, Dollar, Crown, Heart, Lightning, Line, Point, Rhombus, Snowflake, Spark | Particle picture. |
 | WorldParticles → [Simple] → Color → Color | Color | Light blue | | Particle color. |
+| ColorGrading | Toggleable Group | Off | | Changes the colors of the world and the item in your hand, like a photo filter. ESP, glow outlines and the HUD keep their colors. |
+| ColorGrading → Brightness | Decimal | 0.0 | -0.5..0.5 | Makes everything lighter or darker. |
+| ColorGrading → Contrast | Decimal | 1.0 | 0.0..2.0 | Higher makes the difference between light and dark parts stronger. |
+| ColorGrading → Exposure | Decimal | 0.0 | -3.0..3.0 | Like more or less light hitting a camera. |
+| ColorGrading → Saturation | Decimal | 1.0 | 0.0..2.0 | How strong the colors are. 0 is black and white. |
 
 ---
 *Last updated: 2026-11-15, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/customambience/ModuleCustomAmbience.kt)*
