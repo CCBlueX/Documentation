@@ -366,6 +366,35 @@ private val hotbar by itemList("Hotbar", mutableListOf(Items.DIAMOND_SWORD, Item
 
 <hr>
 
+#### `registryList(name, default, valueType, groups)`
+Creates a list of registry entries that also offers groups of your own. Each group is a constant of an enum that implements `ElementGroup`: `tag` is the name shown in the ClickGUI and `icon` is the item shown next to it. Entries of the list are `GroupOrElement.Group(group)` or `GroupOrElement.Element(entry)`. If `default` is a `MutableList`, the order matters and the user drags the ticked rows into place. <br>
+
+| Property  | Description                                | Required | Type                                        | Default |
+|-----------|--------------------------------------------|----------|---------------------------------------------|---------|
+| name      | Name under which the setting is displayed. | Yes      | `String`                                    |         |
+| default   | Initial entries.                           | Yes      | `MutableCollection<GroupOrElement<G, E>>`   |         |
+| valueType | Registry of the entries, e.g. `ValueType.ITEM` or `ValueType.BLOCK`. | Yes | `ValueType`              |         |
+| groups    | Groups the user can pick.                  | Yes      | `Collection<G>`                             |         |
+
+A group is saved as `#` followed by its tag in snake case, between the entry ids: `["#weapon", "minecraft:ender_pearl"]`.
+
+**Example:**
+```kotlin
+enum class ItemGroup(override val tag: String, override val icon: Item) : ElementGroup {
+    WEAPON("Weapon", Items.NETHERITE_SWORD),
+    BLOCKS("Blocks", Items.STONE_BRICKS),
+}
+
+private val slot by registryList(
+    "Slot",
+    mutableListOf<GroupOrElement<ItemGroup, Item>>(GroupOrElement.Group(ItemGroup.WEAPON)),
+    ValueType.ITEM,
+    ItemGroup.entries,
+)
+```
+
+<hr>
+
 #### `vec2f(name, default)`, `vec3i(name, default, useLocateButton, aliases)` and `vec3d(...)`
 Create a vector setting. With `useLocateButton`, the ClickGUI shows a button that sets a 3D vector to the block the player looks at, or to the player's position. <br>
 
@@ -478,4 +507,4 @@ When several `onChange` listeners are registered on one setting, they run in ord
 
 ---
 
-*Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/config/types/group/ValueGroup.kt)*
+*Last updated: 2026-12-04, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/config/types/group/ValueGroup.kt)*
