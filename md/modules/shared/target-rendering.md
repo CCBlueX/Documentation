@@ -9,7 +9,7 @@ Used by: [KillAura](/docs/modules/combat/killaura), [Aimbot](/docs/modules/comba
 | Setting | Type | Default | Range | Description |
 |---|---|---|---|---|
 | TargetRendering | Toggleable Group | On | | Turns the mark on or off. |
-| Mode | Choice | GlowingCircle | Legacy, Circle, Image, GlowingCircle, Ghost, Hearts, Text2D, Arrow | What the mark looks like. |
+| Mode | Choice | GlowingCircle | Legacy, Circle, Image, GlowingCircle, Ghost, Hearts, Torus, Text2D, Arrow | What the mark looks like. Torus is a shiny ring that mirrors what is on your screen around it. |
 | Mode → [Legacy] → Size | Decimal | 0.5 | 0.1..2.0 | How wide the flat box above the target's head is. |
 | Mode → [Legacy] → Height | Decimal | 0.1 | 0.02..2.0 | How thick the box is. |
 | Mode → [Legacy] → Color | Color | | | Color of the box. |
