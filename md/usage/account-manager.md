@@ -14,6 +14,8 @@ On the title screen, click the pen icon next to your name in the account box at 
 
 Every saved account shows in the list, with an icon for its type. Click one to log in to it.
 
+If a session has expired or the login of an account is refused, the account turns grey and gets an **Invalid** tag. You can still click it to try again.
+
 ### Microsoft Login
 
 Use this if you bought Minecraft with a Microsoft account. There are three ways to sign in:
