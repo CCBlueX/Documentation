@@ -51,6 +51,7 @@ In the settings you can:
 - Turn on **Hidden** so the module does not show in the Array List on your HUD.
 - Move sliders, for example range, speed or delay.
 - Turn other options on or off.
+- Change the order of picked choices where the order matters, such as the parts of a name tag. Picked choices are listed first, and you drag them into the order you want.
 
 ![Module Settings Panels](/images/get-started/clickgui/clickgui-settings.png)
 
