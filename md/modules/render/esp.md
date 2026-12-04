@@ -32,6 +32,7 @@ ESP highlights players and mobs so you can see them through walls and from far a
 | Mode → Legacy2D → BackgroundAlpha | Integer | 150 | 0 to 255 | How see-through the marker's background is. |
 | Mode → Glow → Style | Mode Selector | Smooth | Vanilla, Smooth, Outline, Neon, Rainbow, Ripple, Hologram, Halftone, Chromatic, Aura | How the glow looks. |
 | Mode → Glow → Style → (all except Vanilla) → Opacity | Decimal | 1.0 | 0.0 to 1.0 | How strong the glow is. |
+| Mode → Glow → Style → (all except Vanilla) → Brightness | Decimal | 1.0 | 1.0 to 4.0 | How bright the glow is. Higher values make it brighter and whiter. |
 | Mode → Glow → Style → Smooth → Radius | Decimal | 6.0 | 1.0 to 32.0 px | How far the glow reaches. |
 | Mode → Glow → Style → Smooth → Falloff | Decimal | 1.6 | 0.5 to 4.0 | How fast the glow fades. |
 | Mode → Glow → Style → Smooth → Intensity | Decimal | 1.0 | 0.0 to 2.0 | How bright the glow is. |
@@ -90,6 +91,7 @@ ESP highlights players and mobs so you can see them through walls and from far a
 | Mode → Glow → Style → Aura → Intensity | Decimal | 1.2 | 0.0 to 3.0 | How bright the aura is. |
 | Mode → Glow → Style → Aura → Heat | Decimal | 0.3 | 0.0 to 1.0 | How hot and bright the aura's colors look. |
 | Mode → Glow → Style → Aura → Fill | Decimal | 0.1 | 0.0 to 1.0 | How much the entity itself is colored in. |
+| Mode → Glow → DistanceFade | Setting Group | | | Fades the glow by distance. Not used by the Vanilla style. See [Shared: DistanceFade](/docs/modules/shared-settings/distancefade). |
 | ColorMode | Mode Selector | Distance | Distance, Health, Static, Rainbow | How the highlight is colored. |
 | ColorMode → Distance → Saturation | Decimal | 1.0 | 0.0 to 1.0 | How strong the color is. |
 | ColorMode → Distance → Brightness | Decimal | 1.0 | 0.0 to 1.0 | How bright the color is. |
@@ -105,4 +107,4 @@ ESP highlights players and mobs so you can see them through walls and from far a
 | CustomTargets | Toggleable Group | Off | | Gives this module its own choice of targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 
 ---
-*Last updated: 2026-11-15, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/esp/ModuleESP.kt)*
+*Last updated: 2026-12-04, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/master/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/esp/ModuleESP.kt)*

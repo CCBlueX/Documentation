@@ -22,6 +22,7 @@ Use **Filter** and **Items** to choose which items show. With **Blacklist** ever
 | ShowTridents | Toggle | true | | Highlights thrown tridents. |
 | Mode | Mode Selector | Glow | Glow, Box, Legacy2D | How items are highlighted: a glow, a 3D box, or a flat marker. |
 | Mode → Glow → Style | Mode Selector | Smooth | Vanilla, Smooth, Outline, Neon, Rainbow, Ripple, Hologram, Halftone, Chromatic, Aura | How the glow looks. The styles and their settings are the same as in [ESP](/docs/modules/render/esp). |
+| Mode → Glow → DistanceFade | Setting Group | | | Fades the glow by distance. Not used by the Vanilla style. See [Shared: DistanceFade](/docs/modules/shared-settings/distancefade). |
 | Mode → Box → MergeIntersecting | Toggle | false | | Joins boxes that overlap into one shape. |
 | Mode → Legacy2D → Scale | Decimal | 0.1 | 0.02 to 0.3 | Size of the marker. |
 | Mode → Legacy2D → YOffset | Decimal | 0.0 | -1.0 to 1.0 | Moves the marker up or down. |
@@ -30,4 +31,4 @@ Use **Filter** and **Items** to choose which items show. With **Blacklist** ever
 | ColorMode → Static → Color | Color | 255, 179, 72, 255 | | The highlight color. |
 
 ---
-*Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleItemESP.kt)*
+*Last updated: 2026-12-04, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/master/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleItemESP.kt)*
