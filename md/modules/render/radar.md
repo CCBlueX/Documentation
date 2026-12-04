@@ -9,8 +9,7 @@ Radar puts a small arrow on every entity around you, with its name next to it (a
 
 | Setting | Type | Default | Range | Description |
 |---|---|---|---|---|
-| OnlyPlayers | Toggle | false | | Only shows players and ignores mobs and other entities. |
-| HideTeammates | Toggle | false | | Hides players on your team. See [Teams](/docs/modules/misc/teams). |
+| CustomTargets | Toggleable Group | Off | | Gives Radar its own choice of which entities to show, for example only players or no teammates. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 | Show | Multi-Select | InView, Offscreen | InView, Offscreen | **InView** shows arrows on entities you can see on screen. **Offscreen** shows arrows at the screen edge for entities you can't see. At least one must stay on. |
 | EdgeInset | Decimal | 0.0 | 0.0 to 0.9 | Moves the edge arrows inward from the screen border. 0.1 keeps them 10% away from each edge. |
 | PointerMode | Mode Selector | Triangle | Triangle, Image1, Image2 | Shape of the arrows. |

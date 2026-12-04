@@ -27,6 +27,7 @@ Above the tag you can see the armor and items each player has, with short names 
 | BorderWidth | Decimal | 1.0 | 0.0 to 8.0 | How thick the border around the tag is. |
 | BackgroundRadius | Decimal | 2.0 | 0.0 to 16.0 | How round the tag's corners are. |
 | Scale | Curve | 1 at every distance | Distance 0 to 200, Scale 0.25 to 4 | How big the tag is at each distance. |
+| CustomTargets | Toggleable Group | Off | | Gives this module its own choice of targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 
 ---
 *Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/nametags/ModuleNametags.kt)*

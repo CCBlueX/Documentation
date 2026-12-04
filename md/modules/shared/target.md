@@ -10,6 +10,7 @@ Used by: [KillAura](/docs/modules/combat/killaura), [Aimbot](/docs/modules/comba
 |---|---|---|---|---|
 | FOV | Decimal | 180.0 | 0.0..180.0 | How far from where you are looking an enemy can be, in degrees. 180 means anywhere around you. Lower values only pick enemies near the middle of your screen. |
 | HurtTime | Integer | 10 | 0..10 | Skips enemies that were hit very recently. 10 picks everyone. 0 only picks enemies that are not flashing red from a hit. |
+| CustomTargets | Toggleable Group | Off | | Gives the module its own choice of which entities it targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 | Priority | Multi-Select | Type and one more that depends on the module | Type, Health, Distance, Direction, HurtTime, Age | Which enemy to pick first. The first picked option counts most, the next one decides ties, and so on. At least one has to be picked. |
 
 ### Priority options

@@ -20,6 +20,7 @@ Particles throws small shapes like stars or hearts out of an entity every time y
 | Physical → GravityFactor | Decimal | 0.8 | 0.0 to 1.0 | How strongly particles fall. 0 makes them float. |
 | Color | Color | | | Color of the particles. The alpha value sets how see-through they are. |
 | Particle | Multi-Select | Star | Orbiz, Star, Dollar, Crown, Heart, Lightning, Line, Point, Rhombus, Snowflake, Spark | Which shapes to use. With more than one picked, each particle gets a random one. At least one must stay on. |
+| CustomTargets | Toggleable Group | Off | | Gives this module its own choice of targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 
 ---
 *Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleParticles.kt)*

@@ -16,6 +16,7 @@ FakeLag stops lagging for a moment when you take damage or knockback, while you 
 | RecoilTime | Integer | 250 | 0..1000 ms | How long to wait after sending everything before lagging again. |
 | Mode | Choice | Dynamic | Constant, Dynamic | Constant lags all the time. Dynamic only lags when an enemy is in range and lagging keeps you further from them. |
 | FlushOn | Multi-Select | EntityInteract, BlockInteract, Action | EntityInteract, BlockInteract, Action | Sends everything right away when you do one of these: hit or use an entity (EntityInteract), use a block (BlockInteract), or mine or drop things (Action). |
+| CustomTargets | Toggleable Group | Off | | Gives this module its own choice of targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 
 ---
 *Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/combat/ModuleFakeLag.kt)*

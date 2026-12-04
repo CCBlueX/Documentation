@@ -24,6 +24,7 @@ AutoClicker clicks for you while you hold a mouse button, so you don't have to c
 | Use → DelayStart | Toggle | false | | Waits a moment before the first click. |
 | Use → OnlyBlock | Toggle | false | | Only clicks while you hold a block. |
 | Use → RequiresNoInput | Toggle | false | | Clicks even when you are not holding right click. |
+| CustomTargets | Toggleable Group | Off | | Gives this module its own choice of targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 
 ---
 *Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/combat/autoclicker/ModuleAutoClicker.kt)*

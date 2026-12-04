@@ -18,6 +18,7 @@ AutoPearl follows enemies who throw an ender pearl to get away. When an enemy th
 | Limits → DestinationDistance | Decimal | 8.0 | 0.0..30.0 m | Does not throw if your pearl would land further than this from the enemy's pearl. |
 | CombatPauseTime | Integer | 0 | 0..40 ticks | How long to pause fighting modules like KillAura while aiming the pearl, in ticks (20 per second). |
 | SlotResetDelay | Integer Range | 0..0 | 0..40 ticks | How long to wait after throwing before switching back to your old item. |
+| CustomTargets | Toggleable Group | Off | | Gives this module its own choice of targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 
 ---
 *Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/misc/ModuleAutoPearl.kt)*

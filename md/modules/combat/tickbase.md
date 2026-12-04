@@ -32,6 +32,7 @@ TickBase lets you reach an enemy a little earlier than they expect, so you get t
 | Visuals | Toggleable Group | On | | Shows where you will be when the hit lands. |
 | Visuals → Color | Color | | | Color of the path and the outline. |
 | Visuals → BalanceRing | Toggle | true | | Shows a ring around your feet that fills up with saved time. |
+| CustomTargets | Toggleable Group | Off | | Gives this module its own choice of targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 
 ---
 *Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/combat/ModuleTickBase.kt)*

@@ -26,6 +26,7 @@ TotemEffect draws an effect on a player whenever their Totem of Undying saves th
 | Mode → Soul → Colors → SyncColors | Toggle | false | | Uses the fill color for the outline as well. |
 | Mode → Soul → Colors → InnerColor | Color | | | Fill color of the ghost. |
 | Mode → Soul → Colors → OuterColor | Color | | | Outline color of the ghost. |
+| CustomTargets | Toggleable Group | Off | | Gives this module its own choice of targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 
 ---
 *Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/totemeffect/ModuleTotemEffect.kt)*

@@ -65,6 +65,7 @@ Some settings are in ticks (20 per second).
 | CombatPauseTime | Integer | 0 | 0..40 ticks | How long to pause attacking after using a buff. |
 | NotDuringCombat | Toggle | false | | Doesn't use buffs while you are fighting. |
 | IgnoreOpenInventory | Toggle | false | | Keeps using buffs while your inventory is open. |
+| CustomTargets | Toggleable Group | Off | | Gives this module its own choice of targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 
 ---
 *Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/player/autobuff/ModuleAutoBuff.kt)*

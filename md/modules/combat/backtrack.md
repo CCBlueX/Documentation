@@ -26,6 +26,7 @@ Backtrack shows you enemies where they were a moment ago, a little behind where 
 | Esp → [Model] → LightPercent | Integer | 60 | 0..100 % | How bright the model is. |
 | Esp → [Wireframe] → Color | Color | | | Color of the wireframe. |
 | Esp → [Wireframe] → OutlineColor | Color | | | Color of the wireframe's edges. |
+| CustomTargets | Toggleable Group | Off | | Gives this module its own choice of targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 
 ---
 *Last updated: 2026-11-15, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/combat/backtrack/ModuleBacktrack.kt)*

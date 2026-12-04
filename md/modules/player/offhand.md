@@ -48,6 +48,7 @@ The totem has the most checks. It goes in when your health (with absorption) get
 | Block | Toggleable Group | Off | | Keeps blocks in your offhand for building. |
 | Block → WhileScaffold | Toggle | On | | While [Scaffold](/docs/modules/world/scaffold) is on. |
 | Block → WhileEagle | Toggle | On | | While [Eagle](/docs/modules/player/eagle) is on. |
+| CustomTargets | Toggleable Group | Off | | Gives this module its own choice of targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 
 ---
 *Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/player/offhand/ModuleOffhand.kt)*

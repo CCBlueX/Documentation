@@ -30,6 +30,7 @@ A critical hit does extra damage, but normally only when you are falling while y
 | Visuals → Fake | Toggle | false | | Shows the particles on every hit, even ones that are not critical. |
 | Visuals → Critical | Integer | 1 | 0..20 | How many critical hit particle bursts to show. |
 | Visuals → Magic | Integer | 0 | 0..20 | How many enchanted hit particle bursts to show. |
+| CustomTargets | Toggleable Group | Off | | Gives this module its own choice of targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 
 ---
 *Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/combat/criticals/ModuleCriticals.kt)*

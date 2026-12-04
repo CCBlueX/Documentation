@@ -66,6 +66,7 @@ Velocity changes how far you get pushed back when something hits you. You can ta
 | Mode → [Intave-2026-10-02] → JumpReset → Randomize → DelayTicks | Integer Range | 0..5 | 0..10 | How long to wait, in ticks. |
 | Delay | Integer Range | 0..0 | 0..40 ticks | Waits this long before your knockback is changed. |
 | PauseOnFlag | Integer | 0 | 0..20 ticks | How long to stop working after the server pulls you back. |
+| CustomTargets | Toggleable Group | Off | | Gives this module its own choice of targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 
 ---
 *Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/combat/velocity/ModuleVelocity.kt)*

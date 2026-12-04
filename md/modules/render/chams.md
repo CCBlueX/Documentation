@@ -17,6 +17,7 @@ In Normal mode, players are drawn on top of everything. Image mode fills them wi
 | Mode → [Image] → Mapping → [Repeat] → TileWidth | Integer | 256 px | 16..2048 px | Width of each tile. |
 | Mode → [Image] → Filtering | Choice | Nearest | Nearest, Linear | Nearest keeps pixels sharp, Linear makes them smooth. |
 | Mode → [Image] → Offset | Vector2_f | 0, 0 | | Moves the picture sideways and up or down. |
+| CustomTargets | Toggleable Group | Off | | Gives this module its own choice of targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 
 ---
 *Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleChams.kt)*

@@ -102,6 +102,7 @@ ESP highlights players and mobs so you can see them through walls and from far a
 | MaximumDistance | Decimal | 128.0 | 1.0 to 512.0 | How far away entities are still highlighted, in blocks. |
 | Objects | Multi-Select | | | Other things to highlight as well: end crystals, projectiles (like arrows) and vehicles (like boats and minecarts). The vehicle you are riding is never highlighted. |
 | ObjectColor | Color | White, alpha 100 | | Color of the objects picked in Objects. |
+| CustomTargets | Toggleable Group | Off | | Gives this module its own choice of targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 
 ---
 *Last updated: 2026-11-15, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/esp/ModuleESP.kt)*

@@ -14,6 +14,7 @@ TriggerBot attacks when your crosshair is on an enemy, without you holding the a
 | Weapon | Multi-Select | Any | Any, Sword, Axe, Mace, Spear, Pickaxe, Shovel, Hoe, Knockback, FireAspect | Only attacks while you hold one of these. Knockback and FireAspect mean any item with that enchantment. |
 | Criticals | Choice | Smart | Smart, Ignore, Always | When to wait for a critical hit. Smart waits when a critical hit is possible soon. Ignore never waits. Always only hits when it is a critical hit. |
 | DelayPostStopUse | Integer | 0 | 0..20 ticks | How long to wait after you stop using an item before attacking again, in ticks (20 per second). |
+| CustomTargets | Toggleable Group | Off | | Gives this module its own choice of targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 
 ---
 *Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/combat/autoclicker/ModuleTriggerBot.kt)*

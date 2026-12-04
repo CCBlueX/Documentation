@@ -8,8 +8,18 @@ You can also switch a target on or off with the [`.targets`](/docs/commands/clie
 
 | Setting | Type | Default | Range | Description |
 |---|---|---|---|---|
-| Combat | Multi-Select | Players, Hostile, Angerable, WaterCreature, Invisible | Players, Hostile, Angerable, WaterCreature, Passive, ArmorStand, Invisible, Dead, Sleeping, Friends | What combat modules attack. |
-| Visual | Multi-Select | Players, Hostile, Angerable, WaterCreature, Invisible | Self, Players, Hostile, Angerable, WaterCreature, Passive, ArmorStand, Invisible, Dead, Sleeping, Friends | What visual modules show. |
+| Combat | Setting Group | | | What combat modules attack. |
+| Combat → Entities | Registry List | Players, Hostile, Angerable, WaterCreature | Players, Hostile, Angerable, WaterCreature, Passive, ArmorStand | Which kinds of entities combat modules attack. |
+| Combat → Allow | Multi-Select | Invisible | Invisible, Dead, Sleeping, Friends | Extra cases that still count as targets. |
+| Visual | Setting Group | | | What visual modules show. |
+| Visual → Entities | Registry List | Players, Hostile, Angerable, WaterCreature | Players, Hostile, Angerable, WaterCreature, Passive, ArmorStand | Which kinds of entities visual modules show. |
+| Visual → Allow | Multi-Select | Invisible, Teammates | Self, Invisible, Dead, Sleeping, Friends, Teammates | Extra cases that still count as targets. |
+
+In **Entities**, each category opens up into a list of its entity types, each with a picture. Tick the category to pick every entity type in it, including new mobs added later. Tick single entity types to pick only those, for example every hostile mob except zombified piglins.
+
+### Custom targets
+
+Modules that pick targets have a **CustomTargets** setting. It is off by default, and the module then uses the Combat or Visual selection above. Turn it on to give that module its own **Entities** and **Allow** selection, for example to let ESP show villagers while KillAura leaves them alone.
 
 ### What each target means
 
@@ -26,6 +36,7 @@ You can also switch a target on or off with the [`.targets`](/docs/commands/clie
 | Dead | Lets players and mobs count while they are dying. |
 | Sleeping | Lets players count while they sleep in a bed. |
 | Friends | Lets players on your friend list count. Without it, your friends are always left alone. |
+| Teammates | Lets players on your team count. [Teams](/docs/modules/misc/teams) decides who is on your team. Visual only. |
 
 Combat modules never attack anything outside the world border, because the server would not allow it.
 

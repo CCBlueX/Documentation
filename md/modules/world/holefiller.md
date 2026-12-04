@@ -16,6 +16,7 @@ By default it only fills a hole when an enemy is about to step in, and it leaves
 | Filter | Choice | Whitelist | Whitelist, Blacklist | Whitelist: only use the blocks in the list. Blacklist: use any block except those. |
 | Blocks | Registry List | Obsidian | | Blocks for the Filter. |
 | Placing | Setting Group | | | See [Block Placer](/docs/modules/shared-settings/block-placer). |
+| CustomTargets | Toggleable Group | Off | | Gives this module its own choice of targets. See [Custom targets](/docs/global-settings/targets#custom-targets). |
 
 ---
 *Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/ModuleHoleFiller.kt)*
