@@ -87,6 +87,7 @@
             "ElytraTarget": "modules/combat/elytratarget.md",
             "FakeLag": "modules/combat/fakelag.md",
             "Hitbox": "modules/combat/hitbox.md",
+            "InterceptElytra": "modules/combat/interceptelytra.md",
             "KeepSprint": "modules/combat/keepsprint.md",
             "KillAura": "modules/combat/killaura.md",
             "MaceKill": "modules/combat/macekill.md",

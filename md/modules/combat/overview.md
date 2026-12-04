@@ -2,7 +2,7 @@
 
 Combat modules help you fight other players and mobs. They can attack, aim, block or put on armor for you.
 
-There are **29** modules in this category:
+There are **30** modules in this category:
 
 - [Aimbot](/docs/modules/combat/aimbot): Turns your view toward enemies near you.
 - [AutoArmor](/docs/modules/combat/autoarmor): Puts on the best armor in your inventory.
@@ -21,6 +21,7 @@ There are **29** modules in this category:
 - [ElytraTarget](/docs/modules/combat/elytratarget): Chases players while you fly with an elytra.
 - [FakeLag](/docs/modules/combat/fakelag): Makes you look laggy so enemies miss you.
 - [Hitbox](/docs/modules/combat/hitbox): Makes enemies easier to hit.
+- [InterceptElytra](/docs/modules/combat/interceptelytra): Throws wind charges at players who glide with an elytra.
 - [KeepSprint](/docs/modules/combat/keepsprint): Keeps you sprinting when you hit.
 - [KillAura](/docs/modules/combat/killaura): Attacks enemies near you by itself.
 - [MaceKill](/docs/modules/combat/macekill): Makes Mace hits do a lot more damage.

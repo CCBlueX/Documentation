@@ -2,7 +2,7 @@
 
 The Target settings decide which players and mobs a module goes after, and which one it picks first. Who counts as an enemy at all (players, mobs, friends, teams) is set in the global [Targets](/docs/global-settings/targets) settings.
 
-Used by: [KillAura](/docs/modules/combat/killaura), [Aimbot](/docs/modules/combat/aimbot), [AutoBow](/docs/modules/combat/autobow), [AutoRod](/docs/modules/combat/autorod), [AutoShoot](/docs/modules/combat/autoshoot), [CrystalAura](/docs/modules/combat/crystalaura), [ElytraTarget](/docs/modules/combat/elytratarget), [ProjectileAimbot](/docs/modules/combat/projectileaimbot), [TpAura](/docs/modules/combat/tpaura), [TargetStrafe](/docs/modules/movement/targetstrafe), [BlockTrap](/docs/modules/world/blocktrap), [AutoTrap](/docs/modules/world/autotrap).
+Used by: [KillAura](/docs/modules/combat/killaura), [Aimbot](/docs/modules/combat/aimbot), [AutoBow](/docs/modules/combat/autobow), [AutoRod](/docs/modules/combat/autorod), [AutoShoot](/docs/modules/combat/autoshoot), [CrystalAura](/docs/modules/combat/crystalaura), [ElytraTarget](/docs/modules/combat/elytratarget), [InterceptElytra](/docs/modules/combat/interceptelytra), [ProjectileAimbot](/docs/modules/combat/projectileaimbot), [TpAura](/docs/modules/combat/tpaura), [TargetStrafe](/docs/modules/movement/targetstrafe), [BlockTrap](/docs/modules/world/blocktrap), [AutoTrap](/docs/modules/world/autotrap).
 
 ### Settings
 
