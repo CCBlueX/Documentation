@@ -24,6 +24,8 @@ Shows on your Discord profile that you are playing LiquidBounce, with the detail
 
 ### Parts
 
+You can change the order of the parts you pick. They show up on Discord in that order.
+
 | Part | Shows |
 |---|---|
 | ClientName | LiquidBounce |
@@ -40,4 +42,4 @@ Your profile also gets two buttons: Website (liquidbounce.net) and LiquidProxy (
 
 ---
 
-*Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/global/GlobalSettingsRichPresence.kt)*
+*Last updated: 2026-12-07, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/global/GlobalSettingsRichPresence.kt)*
