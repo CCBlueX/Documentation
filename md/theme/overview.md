@@ -105,6 +105,16 @@ The client registers each sound listed under `sounds` as `liquidbounce:theme/<th
 
 `volume` and `pitch` are optional and default to `1.0`. Sounds play in the game's UI category, so the volume sliders apply to them.
 
+### Confirming a screen
+
+When the client opens a theme screen, the theme confirms it once the page is shown by sending a `POST` request to `/api/v1/client/virtualScreen`:
+
+```json
+{"name": "title"}
+```
+
+`name` must be the theme screen that is open right now, otherwise the client answers with `403`. At startup the splash screen stays up until the theme confirms the main menu, for at most 6 seconds. The LiquidBounce theme sends this after every route change.
+
 ### Handling Esc
 
 Pressing **Esc** closes the whole theme screen. While a page has a dialog, dropdown or search open, it can keep the key for itself by sending a `PUT` request to `/api/v1/client/screen/escape`:
