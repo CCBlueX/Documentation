@@ -104,6 +104,16 @@ Walks you to a position with [AutoWalk](/docs/modules/player/autowalk). You writ
 
 ---
 
+### `.come`
+
+Walks you to your [FreeCam](/docs/modules/render/freecam) camera with [AutoWalk](/docs/modules/player/autowalk). FreeCam has to be on. If you walk, you go to the ground or water below the camera. If you fly, you go to the camera itself.
+
+```
+.come
+```
+
+---
+
 ### `.follow`
 
 Walks after a player with [AutoWalk](/docs/modules/player/autowalk).
