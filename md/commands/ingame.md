@@ -204,6 +204,18 @@ Turns the map you are holding into a picture.
 
 ---
 
+### `.peek`
+
+Shows what is inside the shulker box or bundle in your main hand or offhand. You can only look, not take items out.
+
+```
+.peek
+```
+
+Left-click a shulker box or bundle inside it to look into that one too. Press Esc to go back one level. Press your inventory key to close everything.
+
+---
+
 ### `.fakeplayer`
 
 Spawns pretend players that only you can see. They are handy for testing combat modules like KillAura.
