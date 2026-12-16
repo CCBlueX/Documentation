@@ -134,6 +134,7 @@ class SystemBrowser(
 |--------------------------------------------|----------------------------------------------------------------------------------------------|
 | `texture`                                  | The page's current frame as a `BrowserTexture`, or `null`. The client draws it in `viewport` while `visible`. |
 | `viewport`, `visible`, `priority`          | Where the page is, whether it is shown, and the priority it was created with.|
+| `inputListener`                            | The page's `InputListener`, or `null` (the default) if the page takes no input from the client. |
 | `url`                                      | The current page. Setting it navigates.                                                      |
 | `state`                                    | `Idle`, `Loading`, `Success(httpStatusCode)`, `Failure(errorCode, errorText, failedUrl)` or `Stateless`. |
 | `update(width, height)`                    | The window was resized.                                                                      |
@@ -143,7 +144,19 @@ class SystemBrowser(
 
 `BrowserTexture` wraps Minecraft's `TextureSetup` with the texture's size, whether its pixels are BGRA instead of RGBA, and `u1`, `v1`, `u2`, `v2` for the part of the texture that holds the page.
 
-The client does not pass input to pages. A backend whose pages take input listens for it itself, for example with a handler for `MouseButtonEvent` and `KeyboardKeyEvent`, and only acts while the `inputAcceptor` accepts it.
+A backend whose pages take mouse and keyboard input listens for it itself, for example with a handler for `MouseButtonEvent` and `KeyboardKeyEvent`, and only acts while the `inputAcceptor` accepts it.
+
+Files dropped onto the game window go to the first visible page under the pointer that accepts input, if that page has an `inputListener`. The client then calls `filesDropped(paths, localX, localY)` on the page's `InputHandler`, with the position relative to the page's viewport:
+
+```kotlin
+override val inputListener = inputAcceptor?.let { InputListener(this, this, it) }
+
+override fun filesDropped(paths: List<String>, localX: Double, localY: Double) {
+    nativeBrowser.dropFiles(paths, localX, localY)
+}
+```
+
+`InputListener.acceptsInputAt(x, y)` tells whether the page is visible, accepts input and covers that point of the window.
 
 ---
 
