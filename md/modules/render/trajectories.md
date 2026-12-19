@@ -15,7 +15,8 @@ Trajectories draws the path that an arrow, ender pearl, potion or other thrown i
 | ShowMultiShot | Toggle | true | | Draws one path per arrow for a crossbow with Multishot. Higher Multishot levels add more arrows and a wider spread, up to 16 paths. |
 | LineWidth | Decimal | 1.0 | 1.0 to 16.0 | Thickness of the paths for items you or other players hold. |
 | ActiveLineWidth | Decimal | 2.0 | 1.0 to 16.0 | Thickness of the paths for things already flying. |
-| TrajectoryTypes | Multi-Select | All | Arrow, Potion, EnderPearl, FishingBobber, Trident, Snowball, Egg, ExpBottle, FireworkRocket, Fireball, WindCharge | Which kinds of projectiles get a path. At least one must stay on. |
+| AreaEffect | Toggle | true | | Draws a circle where splash potions, lingering potions, firework rockets, fireballs, wither skulls and wind charges will land, showing how far their effect reaches. |
+| TrajectoryTypes | Multi-Select | All | Arrow, Potion, EnderPearl, FishingBobber, Trident, Snowball, Egg, ExpBottle, FireworkRocket, Fireball, DragonFireball, WitherSkull, WindCharge | Which kinds of projectiles get a path. At least one must stay on. |
 | Show | Multi-Select | OtherPlayers, ActiveTrajectoryArrow | AlwaysShowBow, OtherPlayers, ActiveTrajectoryArrow, ActiveTrajectoryOther | **AlwaysShowBow** shows a fully drawn shot for a bow you hold even when you are not drawing it. **OtherPlayers** shows paths for items other players hold. **ActiveTrajectoryArrow** shows paths of arrows already flying. **ActiveTrajectoryOther** does the same for other flying projectiles. |
 | ShowDetailedInfo | Toggleable Group | off | | Adds a label to each path with the flight time, distance, item and thrower. |
 | ShowDetailedInfo → ShowAt | Choice | Entity | Owner, Entity, Landing | Where the label sits: at the thrower, at the projectile, or where it will land. |
