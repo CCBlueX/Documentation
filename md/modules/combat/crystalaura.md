@@ -85,7 +85,7 @@ For crystal PvP it works well with [Surround](/docs/modules/world/surround) and 
 | BasePlace → MinAdvantage | Decimal | 2.0 | 0.1..10.0 | How much more damage a built spot has to do than an existing spot to be worth building. |
 | BasePlace → Placing | Setting Group | | | See [Shared: Block Placer](/docs/modules/shared-settings/block-placer). |
 | TargetRendering | Toggleable Group | On | | See [Shared: TargetRendering](/docs/modules/shared-settings/targetrendering). |
-| RotationMode | Choice | Normal | Normal, None | Whether you turn toward the crystal. Normal turns you. None does not. |
+| RotationMode | Choice | Normal | Normal, None, Crosshair | Whether you turn toward the crystal. Normal turns you. None does not. Crosshair never turns you and only places or breaks crystals where you aim yourself (BasePlace does not build in this mode). |
 | RotationMode → [Normal] → PostMove | Toggle | false | | Turns after you move instead of before. |
 | RotationMode → [Normal] → Instant | Toggle | false | | Turns right away. |
 | RotationMode → [Normal] → Rotations | Setting Group | | | See [Shared: Rotations](/docs/modules/shared-settings/rotations). |
@@ -93,6 +93,8 @@ For crystal PvP it works well with [Surround](/docs/modules/world/surround) and 
 | RotationMode → [None] → PostMove | Toggle | false | | Sends the action after you move instead of before. |
 | RotationMode → [None] → Instant | Toggle | false | | Acts right away. |
 | RotationMode → [None] → SendRotationPacket | Toggle | false | | Still tells the server where you look. |
+| RotationMode → [Crosshair] → PostMove | Toggle | false | | Sends the action after you move instead of before. |
+| RotationMode → [Crosshair] → Instant | Toggle | false | | Acts right away. |
 
 ---
 *Last updated: 2026-11-11, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/combat/crystalaura/ModuleCrystalAura.kt)*
