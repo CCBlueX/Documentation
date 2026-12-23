@@ -40,6 +40,7 @@ Some settings are in ticks (20 per second).
 | Pot → TillGroundDistance | Decimal | 2.0 | 1.0..5.0 | Only throws when the ground is this many blocks below you or closer. |
 | Pot → DoNotBenefitOthers | Toggle | true | | Doesn't throw if an enemy nearby would get the effect too. |
 | Pot → AllowLingering | Toggle | false | | Also uses lingering potions. |
+| Pot → Trigger | Multi-Select | Needed | Needed, UseKey | When it throws. Needed throws potions by itself when you need them. UseKey looks down for you when you hold a helpful splash or lingering potion and press use, so it hits you and your view stays where it is. |
 | Drink | Toggleable Group | On | | Drinks normal potions. |
 | Drink → Potions | Setting Group | | | Effects it will drink potions for. |
 | Drink → Potions → Health | Toggleable Group | On | | Instant Health when you are hurt. |
