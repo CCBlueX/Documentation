@@ -40,15 +40,6 @@ Many modules use these settings, for example [KillAura](/docs/modules/combat/kil
 | AngleSmooth → [AI] → Correction | Choice | Interpolation | Interpolation, Linear, None | Smooths the model's turns a bit more. Interpolation works best. |
 | AngleSmooth → [AI] → OutputMultiplier → Yaw | Decimal | 1.5 | 0.5..2.0 | Makes the model's left and right turns bigger or smaller. |
 | AngleSmooth → [AI] → OutputMultiplier → Pitch | Decimal | 1.0 | 0.5..2.0 | Makes the model's up and down turns bigger or smaller. |
-| ShortStop | Toggleable Group | Off | | Sometimes stops turning for a moment. Only in KillAura and TpAura. |
-| ShortStop → Rate | Integer | 3 | 1..25 % | How often it stops, each tick. |
-| ShortStop → Duration | Integer Range | 1..2 | 1..5 ticks | How long it stops. |
-| Fail | Toggleable Group | Off | | Sometimes looks a bit away from the target, like a player who misses. Only in KillAura and TpAura. |
-| Fail → Rate | Integer | 3 | 1..100 % | How often it looks away, each tick. |
-| Fail → Factor | Decimal | 0.04 | 0.01..0.99 | How far it drifts away. |
-| Fail → StrengthHorizontal | Decimal Range | 5.0..10.0 | 1.0..90.0 ° | How far it looks away left or right. |
-| Fail → StrengthVertical | Decimal Range | 0.0..2.0 | 0.0..90.0 ° | How far it looks away up or down. |
-| Fail → TransitionInDuration | Integer Range | 1..4 | 0..20 ticks | How long it looks away. |
 | MovementCorrection | Choice | Silent | Off, Strict, Silent, ChangeLook | How your walking fits the way the server sees you look. Off walks where your screen looks; it feels best but anticheats can notice. Strict walks the way the server sees you look. Silent does the same but keeps your walking direction smoother. ChangeLook really turns your camera. |
 | ResetThreshold | Decimal | 2.0 | 1.0..180.0 | When turning back, how close to where you really look counts as done, in degrees. |
 | TicksUntilReset | Integer | 5 | 1..30 ticks | How long to wait after the module is done before turning back to where you really look. |

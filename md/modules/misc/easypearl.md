@@ -11,7 +11,6 @@ It works with pearls in your hotbar or offhand. For pearls thrown for you during
 
 | Setting | Type | Default | Range | Description |
 |---|---|---|---|---|
-| AimOffThreshold | Decimal | 2.0 | 0.5..10.0 | How close (in degrees) your aim has to be to the right angle before it throws. Lower is more exact. |
 | ReachableCheck | Toggle | true | | Doesn't throw at spots the pearl can't reach and warns you instead. |
 | Rotations | Setting Group | | | See [Shared: Rotations](/docs/modules/shared-settings/rotations). |
 | ShowDistance | Toggle | true | | Shows how far away the spot is. |
