@@ -107,6 +107,9 @@ To try different anti-cheats yourself, see the [CCBlueX Anti-Cheat Test Server](
 |---|---|
 | mc.themoskau.xyz | Old NCP |
 | duels.nezha.ac | 6+ anticheats |
+| rewound.cc | Old custom NCP |
+| cubehvh.net | Custom (old NCP-based) |
+| mchvh.org | Grim, NCP, Intave, Matrix, Vulcan |
 
 ### Other
 
