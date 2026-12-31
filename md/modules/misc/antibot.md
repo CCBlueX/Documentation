@@ -19,6 +19,10 @@ Pick the mode that fits your server. The Matrix, Intave and Horizon modes are ma
 | Mode → [Custom] → AlwaysInRadius → AlwaysInRadiusRange | Decimal | 20.0 | 5.0..30.0 | Size of that area in blocks. |
 | Mode → [Custom] → Age | Toggleable Group | Off | | Marks players who only just appeared. |
 | Mode → [Custom] → Age → Minimum | Integer | 20 | 0..120 ticks | How long a player has to be around before they are trusted, in ticks (20 per second). |
+| Mode → [Custom] → Moved | Toggleable Group | Off | | Marks players who have not moved. |
+| Mode → [Custom] → Moved → Minimum | Integer | 160 | 20..400 ticks | The time used for this check, in ticks (20 per second). |
+| Mode → [Custom] → Metadata | Toggleable Group | Off | | Marks players the server sends very little information about. |
+| Mode → [Custom] → Metadata → Maximum | Integer | 3 | 0..10 entries | How many pieces of information still count as very little. |
 | Mode → [Custom] → Armor | Toggleable Group | Off | | Marks players whose armor is not in the lists below. |
 | Mode → [Custom] → Armor → Helmet | Multi-Select | Nothing | Nothing, Leather, Chain, Iron, Gold, Diamond, Netherite, TurtleScute, Pumpkin, Skull | Helmets a real player may wear. |
 | Mode → [Custom] → Armor → Chestplate | Multi-Select | Nothing | Nothing, Leather, Chain, Iron, Gold, Diamond, Netherite, Elytra | Chestplates a real player may wear. |
