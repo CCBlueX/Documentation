@@ -14,7 +14,7 @@ Pick the mode that fits your server. The Matrix, Intave and Horizon modes are ma
 | Mode | Mode Selector | Custom | Custom, Matrix-2021-10-18, Intave-2022-07-28, Horizon-2021-10-18 | Which way of finding bots to use. |
 | Mode → [Custom] → InvalidGround | Toggleable Group | On | | Marks players who say they stand on the ground while they float. |
 | Mode → [Custom] → InvalidGround → VLToConsiderAsBot | Integer | 10 | 1..50 flags | How many times a player has to do this before they count as a bot. |
-| Mode → [Custom] → Conditions | Multi-Select | NoGameMode, IllegalPitch, FakeEntityID | Duplicate, NoGameMode, IllegalPitch, FakeEntityID, NeedHit, IllegalHealth, Swung, Critted, Attributes, IllegalScale | Extra checks. A player who fails any selected check counts as a bot. |
+| Mode → [Custom] → Conditions | Multi-Select | NoGameMode, IllegalPitch, FakeEntityID | Duplicate, NoGameMode, Ping, IllegalPitch, FakeEntityID, NeedHit, IllegalHealth, Swung, Critted, Attributes, IllegalScale | Extra checks. A player who fails any selected check counts as a bot. |
 | Mode → [Custom] → AlwaysInRadius | Toggleable Group | Off | | Marks players who never leave the area around you. |
 | Mode → [Custom] → AlwaysInRadius → AlwaysInRadiusRange | Decimal | 20.0 | 5.0..30.0 | Size of that area in blocks. |
 | Mode → [Custom] → Age | Toggleable Group | Off | | Marks players who only just appeared. |
@@ -36,4 +36,4 @@ Pick the mode that fits your server. The Matrix, Intave and Horizon modes are ma
 | NotInTabList → Grace | Integer | 0 | 0..200 ticks | How long a new player may be missing from the tab list before they count as a bot, in ticks (20 per second). |
 
 ---
-*Last updated: 2026-11-15, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/misc/antibot/ModuleAntiBot.kt)*
+*Last updated: 2026-12-31, based on [source code](https://github.com/CCBlueX/LiquidBounce/blob/d0486b17c/src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/misc/antibot/ModuleAntiBot.kt)*
