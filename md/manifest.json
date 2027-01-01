@@ -23,7 +23,13 @@
         "Fixing FPS": "troubleshooting/fps.md"
     },
     "LiquidProxy": {
-        "Overview": "liquidproxy/overview.md"
+        "Overview": "liquidproxy/overview.md",
+        "Install on Windows": "liquidproxy/install-windows.md",
+        "Install on Linux": "liquidproxy/install-linux.md",
+        "Using the App": "liquidproxy/app.md",
+        "Gaming VPN": "liquidproxy/gaming-vpn.md",
+        "Proxy Manager and Routes": "liquidproxy/proxy-manager.md",
+        "Troubleshooting": "liquidproxy/troubleshooting.md"
     },
     "Commands": {
         "Overview": "commands/overview.md",

@@ -1,82 +1,79 @@
 ## LiquidProxy
 
-[LiquidProxy](https://liquidproxy.net) is a game proxy for Minecraft Java Edition only. It gives your connection a different IP address, so you can get past IP bans and AntiVPN plugins. It is a separate paid subscription and needs no download.
+[LiquidProxy](https://liquidproxy.net) gives your Minecraft a different IP address. An IP address is the number a server sees when you join. Use LiquidProxy when a server has banned your IP or kicks players who use a VPN. It works with Minecraft: Java Edition and is a separate paid subscription.
+
+### Ways to use it
+
+| | Works with | How to set it up |
+|---|---|---|
+| **LiquidProxy App** | Every launcher and every client on Windows and Linux | [Windows](/docs/liquidproxy/install-on-windows), [Linux](/docs/liquidproxy/install-on-linux) |
+| **Proxy Manager** | LiquidBounce and other clients with a proxy manager | [Proxy Manager](/docs/liquidproxy/proxy-manager-and-routes#proxy-manager) |
+| **Minecraft Routes** | Every client, with nothing to install | [Minecraft Routes](/docs/liquidproxy/proxy-manager-and-routes#minecraft-routes) |
+
+The App is the easiest way. You start Minecraft, and the App sends it through LiquidProxy.
+
+The App is in closed beta. You can use it if your LiquidProxy subscription started at least one month ago, or if you bought LiquidProxy as a gift for someone. The **App** tab on your [dashboard](https://liquidproxy.net/dashboard) shows whether your account is in. The Proxy Manager and Minecraft Routes work with every subscription.
+
+Use only one way at a time.
 
 ### Plans
 
 | | Basic | Pro |
 |---|---|---|
-| Dedicated network | Yes | Yes |
-| Residential network | No | Yes |
-| Accounts at once | 2 | 2 |
+| **Smart** | Yes | Yes |
+| **Dedicated** | Yes | Yes |
+| **Residential** | No | Yes |
+| Minecraft accounts at once | 2 | 2 |
 
-- **Dedicated**: data center IPs. Lowest ping, and a connection can last up to a week. Some AntiVPN plugins detect it.
-- **Residential**: home connection IPs. Gets past strict AntiVPN (v4Guard and similar).
+**Smart**, **Dedicated** and **Residential** are the networks you can choose from:
+
+- **Smart** picks the network that works on each server. Start with this one.
+- **Dedicated** has the lowest ping, and a connection can last up to a week. Some servers notice that it is a proxy.
+- **Residential** is harder for servers to notice. The ping can be higher, and connections end sooner. They often last up to 24 hours in Europe, and 30 to 90 minutes in the US and Asia.
 
 #### Which plan do I need?
 
-Enter your server in the **Server Compatibility Checker** on [liquidproxy.net](https://liquidproxy.net/#server-checker), below the plans. It recommends a plan based on our latest test of that server.
+Enter your server in the **Server Compatibility Checker** on [liquidproxy.net](https://liquidproxy.net/#server-checker). It recommends a plan based on our latest test of that server.
 
-![Server Compatibility Checker recommending Pro](/images/liquidproxy-server-checker.png)
+![Server Compatibility Checker recommending Basic for a server](/images/liquidproxy-server-checker.png)
 
 - **We recommend Basic** or **We recommend Pro**: this plan got in when we tested the server.
 - **Not tested yet**: Pro is the safer pick. You can ask us to test the server.
 - **No plan works here right now**: the server blocks all our networks or only lets in certain countries.
 
-Servers change their AntiVPN, so a recommendation is not a guarantee.
+Servers change their protection, so a recommendation is not a guarantee.
 
-Upgrade (you pay only the difference) or cancel under **Manage Subscription** at [liquidproxy.net/subscription](https://liquidproxy.net/subscription).
-
-### Connect
-
-Open the [dashboard](https://liquidproxy.net/dashboard). The **Connect** card has two ways to connect. Video: [setup tutorial](https://www.youtube.com/watch?v=W0dSieDq2qQ).
-
-#### Proxy Manager (recommended)
-
-![Proxy Manager tab of the Connect card](/images/liquidproxy-proxy-manager.png)
-
-1. Pick a **Proxy type**, **Port** and **Location**. **Smart** picks the network that works on each server; **Auto** picks the closest location.
-2. Copy the **URL**, e.g. `socks5://user:pass@smart.eu-fra.liquidproxy.net:1080`. Click a part of it to copy only that part.
-3. In LiquidBounce open the [Proxy Manager](/docs/usage/proxy-manager), press **Add from Clipboard**, select the proxy and join.
-
-Ports 80, 443, 993, 1080 and 25565 all take HTTP and SOCKS5. If one doesn't connect, try 443. **Regenerate credentials** makes a new password, and the old one stops working right away.
-
-#### Minecraft Routes (any client)
-
-![Minecraft Routes tab of the Connect card](/images/liquidproxy-minecraft-routes.png)
-
-1. **Add route** with the server address.
-2. Copy the route into your Minecraft server list and join it.
-
-A route made on **Auto** follows the location picked above, so copy it again after changing location. If a server says "Not authenticated with Minecraft.net", use the Proxy Manager.
+To upgrade your plan, click **Manage** in the **Subscription** card on your [dashboard](https://liquidproxy.net/dashboard). You pay only the difference. To cancel, turn off **Auto Renew** there.
 
 ### Locations
 
-Frankfurt, Gravelines, London, Stockholm, Warsaw, Madrid, Los Angeles, Chicago, Seattle, New York, Atlanta, Beauharnois, São Paulo, Singapore. Pick the one closest to the game server. The list shows your ping to each one.
+Frankfurt, Gravelines, London, Stockholm, Warsaw, Madrid, Los Angeles, Chicago, Seattle, New York, Atlanta, Beauharnois, São Paulo, Singapore.
 
-### IPs
+Pick the one closest to the game server, or leave **Auto**, which picks a good one near you. The list shows your ping to each location.
 
-- Each Minecraft name keeps the same IP per server and location, and no other player gets it there.
-- You get a new one after 3 days without joining, when the IP stops working, or when you press **New IP on next join** in **Connections**.
+### Your IP
+
+Each Minecraft account keeps its own IP on a server. Another location has another IP.
+
+You get a new one when:
+
+- you click **Change IP** in the App, or **New IP on next join** on the dashboard
+- you pick another network
+- you don't join for a while (the dashboard shows how long your IP is saved)
+- the IP stops working
 
 ### Dashboard
 
-![Connections card](/images/liquidproxy-connections.png)
+![Connections card with green, yellow and white rows](/images/liquidproxy/connections.png)
 
-**Connections** lists your games of the last 7 days: green is playing now (power button disconnects), yellow is an offline account with a saved IP, white is past. Open a row to see the server and IP type. **Usage** shows your total playtime, servers, accounts and IPs.
+**Connections** on your [dashboard](https://liquidproxy.net/dashboard) lists your games of the last 7 days:
+
+- Green: you are playing. The power button disconnects you.
+- Yellow: you are offline, and your IP is saved for next time. The round arrow is **New IP on next join**.
+- White: a game from before. Click it to see more.
 
 ### Limits
 
-- 2 Minecraft accounts at once per subscription. If you see "maximum number of simultaneous connections", disconnect somewhere else or wait a few minutes. For more accounts you need another subscription.
+One subscription is for you alone. You can play with two Minecraft accounts at the same time on one PC. For more accounts you need another subscription.
 
-### Troubleshooting
-
-| Problem | Fix |
-|---|---|
-| Frequent disconnects | Try another location, check the network (Dedicated vs. Residential) and your protocol version. |
-| Network protocol error | Not LiquidProxy: use the right protocol version, turn off **Auto Config** if it changes it. |
-| Server still detects VPN | Use Residential, a location in the server's country, or **New IP on next join**. Try another account if it got restricted. |
-| Hypixel "Security blocked" | This comes from low-quality alt accounts. The proxy doesn't cause it. |
-| Subscription missing | Log out and in again, check the payment went through. |
-
-Still stuck? [Contact support](https://ccbluex.net/contact) with your UID ([liquidproxy.net/account](https://liquidproxy.net/account)), the server, location and network.
+Something doesn't work? See [Troubleshooting](/docs/liquidproxy/troubleshooting).
